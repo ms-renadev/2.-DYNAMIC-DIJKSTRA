@@ -7,34 +7,20 @@
 */
 #include "dijkstra_operations.h"
 using namespace std;
-//void menu
+
 int main(){
 
-    //menu: 
-    //choose existing graphs
-        // dense graph
-        // 
-    //create new graph
-    //run dihjstra
-
-
-
-
-    ifstream inFile_1("../input.txt");
-
-    if (!(inFile_1.is_open())) {
-        cout << "!!! ERROR: input.txt not found !!!" << endl;
-        return 1;
-    }else{
-        cout << "Step 1. file opened successfully\n";
-    }
+    ifstream inFile_1;
+    inFile_1.open("../input.txt");
+    //ftream file1(input)
+    ifstream infile("../input.txt");
 
     int v_count;
-    if (!(inFile_1 >> v_count)) 
+    if (!(infile >> v_count)) 
         return 1;
 
     Dijkstra solver1(v_count);
-    solver1.loadMatrix(inFile_1);
+    solver1.loadMatrix(infile);
     inFile_1.close();
 
     solver1.displayMatrix();

@@ -31,7 +31,6 @@ class Dijkstra{
         ~Dijkstra();
         void loadMatrix(ifstream& inFile);
         void displayMatrix();
-        int findMinDistance();
         void dijkstra_algorithm(int source);
         void printPath(int target_Vertex, ofstream& outFile);
         void saveResult_outfile(int target, int source);
